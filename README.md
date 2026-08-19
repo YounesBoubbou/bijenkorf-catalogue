@@ -1,4 +1,4 @@
-# bijenkorf-catalogue
+# shop-catalogue
 
 A small product catalogue REST API written in Spring Boot 3. Built as a portfolio piece to demonstrate the layered patterns I'd reach for on a real backend team: clear separation of controller / service / repository, validated DTOs as records, a global exception handler, and an in-memory H2 store seeded on startup so the project is runnable in one command.
 
